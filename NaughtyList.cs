@@ -18,7 +18,8 @@ public static class NaughtyList
         ["kevin"] = new NeedsSantaApproval("Kevin", "Shipped to prod on a Friday, but fixed it before dinner."),
         ["ada"] = new Nice("Ada", "A shiny new analytical engine"),
         ["grace"] = new Nice("Grace", "A fresh pack of nanosecond wires"),
-        ["linus"] = new Naughty("Linus", "Too many flames on the mailing list"),
+        ["alice"] = new Nice("Alice", "A fresh set of encryption keys"),
+        ["bobby"] = new Naughty("Bobby", "Dropped the students table. Again."),
         ["mallory"] = new Naughty("Mallory", "Tampered with the reindeer manifest"),
     };
 

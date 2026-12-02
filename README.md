@@ -26,8 +26,8 @@ error CS8509: The switch expression does not handle all possible values of its i
 | Name | Result |
 | --- | --- |
 | `kevin` | NeedsSantaApproval |
-| `ada`, `grace` | Nice (with a gift) |
-| `linus`, `mallory` | Naughty (with a reason) |
+| `ada`, `grace`, `alice` | Nice (with a gift) |
+| `bobby`, `mallory` | Naughty (with a reason) |
 | anything else | NotFound (`isError: true`) |
 
 ## Run
