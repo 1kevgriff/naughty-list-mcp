@@ -1,0 +1,1 @@
+{"name":"naughty-list-slides","private":true,"type":"module","scripts":{"dev":"slidev --open","build":"slidev build","export":"slidev export","mcp":"slidev mcp slides.md"},"dependencies":{"@slidev/cli":"^53.2.1","@slidev/theme-default":"^0.25.0"}}

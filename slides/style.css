@@ -1,0 +1,6 @@
+/* Large code so it reads on a 1080p recording with the webcam overlay. */
+.slidev-layout pre.shiki,
+.slidev-layout .slidev-code {
+  font-size: 1.6rem !important;
+  line-height: 1.45 !important;
+}
