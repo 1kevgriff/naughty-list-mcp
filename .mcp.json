@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "slidev": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "pnpm", "--dir", "slides", "exec", "slidev", "mcp", "slides.md"]
+    },
+    "naughty-list": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--no-build", "--project", "src"]
+    }
+  }
+}
