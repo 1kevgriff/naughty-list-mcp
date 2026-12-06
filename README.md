@@ -21,13 +21,17 @@ error CS8509: The switch expression does not handle all possible values of its i
 
 ## Tool
 
-`check_naughty_list(name)`. The lookup ignores case.
+`check_naughty_list(name)` takes a full name (`Kevin G.`) or a first name (`Kevin`). The lookup ignores case.
+
+`pull_list()` returns the whole list.
+
+The list is in `src/SantasList.cs`: 150 people, each one Nice, Naughty or NeedsSantaApproval. Some examples:
 
 | Name | Result |
 | --- | --- |
-| `kevin` | NeedsSantaApproval |
-| `ada`, `grace` | Nice (with a gift) |
-| `linus`, `mallory` | Naughty (with a reason) |
+| `Kevin G.` | NeedsSantaApproval |
+| `Anton Z.`, `Arjun L.` | Nice (with a gift) |
+| `Aisha T.`, `Grace Z.` | Naughty (with a silly reason) |
 | anything else | NotFound (`isError: true`) |
 
 ## Run
@@ -35,7 +39,7 @@ error CS8509: The switch expression does not handle all possible values of its i
 Requires the .NET 11 SDK.
 
 ```sh
-dotnet run
+dotnet run --project src
 ```
 
 The server reads JSON-RPC on stdin and writes it on stdout. Logs go to stderr. Normally an MCP client starts it for you.
@@ -50,7 +54,7 @@ Create `.vscode/mcp.json` in your workspace:
     "naughty-list": {
       "type": "stdio",
       "command": "dotnet",
-      "args": ["run", "--project", "/absolute/path/to/naughty-list-mcp"]
+      "args": ["run", "--project", "/absolute/path/to/naughty-list-mcp/src"]
     }
   }
 }
@@ -61,7 +65,7 @@ Start the server from the `mcp.json` CodeLens, then ask Copilot Chat in Agent mo
 ## Claude Code
 
 ```sh
-claude mcp add naughty-list -- dotnet run --project /absolute/path/to/naughty-list-mcp
+claude mcp add naughty-list -- dotnet run --project /absolute/path/to/naughty-list-mcp/src
 ```
 
 ## Claude Desktop
@@ -73,7 +77,7 @@ Add this to `claude_desktop_config.json`:
   "mcpServers": {
     "naughty-list": {
       "command": "dotnet",
-      "args": ["run", "--project", "/absolute/path/to/naughty-list-mcp"]
+      "args": ["run", "--project", "/absolute/path/to/naughty-list-mcp/src"]
     }
   }
 }
