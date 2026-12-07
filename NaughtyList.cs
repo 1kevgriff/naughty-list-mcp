@@ -21,6 +21,8 @@ public static class NaughtyList
         ["alice"] = new Nice("Alice", "A fresh set of encryption keys"),
         ["bobby"] = new Naughty("Bobby", "Dropped the students table. Again."),
         ["mallory"] = new Naughty("Mallory", "Tampered with the reindeer manifest"),
+        ["matt"] = new NeedsSantaApproval("Matt", "Started C# Advent, but is writing more Python and C++ these days"),
+        ["calvin"] = new Nice("Calvin", "Kept C# Advent going in 2026")
     };
 
     public static CheckResult Lookup(string name) =>
